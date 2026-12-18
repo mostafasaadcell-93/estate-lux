@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Estate Lux Real Estate</title>
+<meta name="description" content="Estate Lux: turning properties into possibilities. Prime land plots, villas and apartments in Lebanon.">
+<meta name="theme-color" content="#f7f6f2">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Estate Lux">
+<meta property="og:title" content="Estate Lux | Turning properties into possibilities">
+<meta property="og:description" content="Looking for the perfect land investment? Discover our newest prime plots, villas and apartments.">
+<meta property="og:image" content="assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="assets/css/site.css">
+<script>
+  (function () {
+    var h = document.documentElement; h.classList.add("js");
+    var seen = false;
+    try { seen = sessionStorage.getItem("el-intro") === "1"; } catch (e) {}
+    var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!seen && !still) h.classList.add("show-intro");
+    var lang = "en";
+    try { lang = localStorage.getItem("el-lang") === "ar" ? "ar" : "en"; } catch (e) {}
+    if (lang === "ar") {
+      h.lang = "ar"; h.dir = "rtl";
+      var f = document.createElement("link"); f.rel = "stylesheet"; f.id = "ar-fonts";
+      f.href = "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Noto+Kufi+Arabic:wght@300;500;700&display=swap";
+      document.head.appendChild(f);
+    }
+  })();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "RealEstateAgent",
+  "name": "Estate Lux",
+  "description": "Turning properties into possibilities.",
+  "telephone": "+96170444495",
+  "areaServed": "Lebanon",
+  "sameAs": ["https://instagram.com/estateluxrealestate", "https://facebook.com/Estateluxrealestate"]
+}
+</script>
+<script>
+  /* Visit counter: Vercel Web Analytics, loaded only on the live site (enable Analytics in the Vercel project) */
+  if (!/claude\.ai|claudeusercontent|localhost|127\.0\.0\.1/.test(location.hostname)) {
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    var va = document.createElement("script"); va.defer = true; va.src = "/_vercel/insights/script.js"; document.head.appendChild(va);
+  }
+</script>
+</head>
+<body>
+
+<!-- The mark, drawn once and reused. Swap for Estate Lux's own logo file when they send it. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 64 64">
+    <circle cx="32" cy="32" r="27" fill="none" stroke="var(--slate)" stroke-width="4.5"/>
+    <g fill="var(--blue)">
+      <path d="M34 47V27l5-3.5V47zM41 47V20l5-3.5V47zM48 47V13l5-3.5V47z"/>
+      <path d="M10.500 47V33.500L21.500 24l11 9.500V47z"/>
+    </g>
+    <path d="M18 34h7v7h-7zM21.500 34v7M18 37.500h7" fill="var(--paper)" stroke="var(--blue)" stroke-width="1"/>
+  </symbol>
+</svg>
+
+<!-- Opening intro: the ring draws, the name settles, the sheet lifts -->
+<div class="intro" id="intro" aria-hidden="true">
+  <canvas class="intro-topo" data-topo="3" data-topo-style="soft"></canvas>
+  <div class="intro-logo">
+    <svg class="intro-mark" viewBox="0 0 64 64"><circle class="intro-ring" cx="32" cy="32" r="27" pathLength="100"/><g class="intro-bars"><path d="M34 47V27l5-3.5V47zM41 47V20l5-3.500V47zM48 47V13l5-3.500V47z"/><path d="M10.500 47V33.500L21.500 24l11 9.500V47z"/></g></svg>
+    <span class="intro-word"><b>ESTATE</b><i>LUX</i></span>
+    <span class="intro-sub">Turning properties into possibilities</span>
+  </div>
+  <p class="intro-skip">Tap to skip</p>
+</div>
+
+<header class="site-header">
+  <div class="shell bar">
+    <a class="brand" href="#home" data-go="home" aria-label="Estate Lux, home">
+      <span class="logo"><svg class="logo-mark"><use href="#mark"/></svg><span class="logo-word"><b>ESTATE</b><i>LUX</i></span></span>
+    </a>
+    <nav class="tabs" aria-label="Main">
+      <a href="#home" data-go="home" data-tab="home">Home</a>
+      <a href="#listings" data-go="listings" data-tab="listings">Listings</a>
+      <a href="#about" data-go="about" data-tab="about">About us</a>
+      <a href="#contact" data-go="contact" data-tab="contact">Contact us</a>
+    </nav>
+    <div class="bar-tools">
+      <a class="saved-link" href="#saved" data-go="saved" aria-label="Saved listings">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.500s-7.500-4.600-7.500-10.100A4.300 4.300 0 0 1 12 7.600a4.300 4.300 0 0 1 7.500 2.800c0 5.500-7.500 10.100-7.500 10.100Z"/></svg>
+        <span data-saved-count>0</span>
+      </a>
+      <button class="lang" type="button" data-lang-toggle lang="ar">عربي</button>
+      <button class="btn blue small" type="button" data-visit="">Get in touch</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ================= HOME ================= -->
+  <section class="view" id="view-home" aria-label="Home">
+    <div class="hero">
+      <canvas class="hero-topo" data-topo="12" data-topo-style="live" aria-hidden="true"></canvas>
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Estate Lux · Real estate</p>
+          <h1 class="hero-title"><span class="tape">Looking for <b class="blue">the perfect</b> land <b>investment?</b></span></h1>
+          <p class="hero-lead">Turning properties into possibilities. Discover our newest prime plots, villas and apartments.</p>
+          <div class="hero-actions">
+            <a class="btn blue" href="#listings" data-go="listings">See new listings</a>
+            <a class="btn line" href="#land" data-go="land">Find me a plot</a>
+          </div>
+          <form class="search" data-search aria-label="Search listings">
+            <label class="sf" for="s-type"><span>Type</span><select id="s-type" name="type" data-type-options></select></label>
+            <label class="sf" for="s-place"><span>Area</span><select id="s-place" name="place" data-place-options></select></label>
+            <label class="sf" for="s-budget"><span>Max budget</span><select id="s-budget" name="budget" data-budget-options></select></label>
+            <button class="btn blue" type="submit" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.500"/><path d="m16 16 4.500 4.500"/></svg></button>
+          </form>
+        </div>
+        <div class="hero-poster" data-hero-poster></div>
+      </div>
+    </div>
+
+    <section class="band shell" aria-labelledby="new-title">
+      <div class="head-row">
+        <div class="sec-head rv">
+          <p class="eyebrow">New listings</p>
+          <h2 class="title" id="new-title">Our newest <b>plots and homes</b></h2>
+        </div>
+        <a class="link" href="#listings" data-go="listings">View all listings</a>
+      </div>
+      <div class="grid" data-latest></div>
+    </section>
+
+    <section class="why" id="why" aria-labelledby="why-title">
+      <div class="shell band why-grid">
+        <div class="sec-head rv">
+          <p class="eyebrow">Why us?</p>
+          <h2 class="title" id="why-title">Property, handled <b>with care</b></h2>
+          <p class="lead">Buying land or a home is a big decision. We keep it clear from the first visit to the signature.</p>
+        </div>
+        <ol class="why-list">
+          <li class="rv"><h3>We know the land</h3><p>We visit every plot ourselves: the road, the slope, the view and the neighbours.</p></li>
+          <li class="rv"><h3>Clear numbers</h3><p>Size, price and price per square metre on every listing, with nothing hidden.</p></li>
+          <li class="rv"><h3>One person to call</h3><p>The same advisor answers you from the first message to the handover.</p></li>
+          <li class="rv"><h3>Paperwork checked</h3><p>We go through the deed and the zoning with you before you commit.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="services" id="services" aria-labelledby="services-title">
+      <canvas class="services-topo" data-topo="27" data-topo-style="dark" aria-hidden="true"></canvas>
+      <div class="shell band">
+        <div class="sec-head rv">
+          <p class="eyebrow">Our services</p>
+          <h2 class="title" id="services-title">Turning properties <b>into possibilities</b></h2>
+        </div>
+        <ul class="service-grid">
+          <li class="rv"><span class="num">01</span><h3>Land investment</h3><p>Prime plots chosen for their location, their access and what they can become.</p></li>
+          <li class="rv"><span class="num">02</span><h3>Buying a home</h3><p>Villas and apartments that match your budget, your area and how you live.</p></li>
+          <li class="rv"><span class="num">03</span><h3>Selling your property</h3><p>A fair price, good photos and buyers who are ready to move.</p></li>
+          <li class="rv"><span class="num">04</span><h3>Valuation and advice</h3><p>What your land or home is worth today, and what to do with it next.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="band shell" aria-labelledby="sold-title">
+      <div class="head-row">
+        <div class="sec-head rv">
+          <p class="eyebrow">Sold out</p>
+          <h2 class="title" id="sold-title">Recently <b>sold</b></h2>
+        </div>
+        <a class="link" href="#sold" data-go="sold">View sold listings</a>
+      </div>
+      <div class="grid" data-sold></div>
+    </section>
+
+    <section class="land-band" id="land" aria-labelledby="land-title">
+      <div class="shell band land-grid">
+        <div class="land-copy rv">
+          <p class="eyebrow">Land</p>
+          <h2 class="title" id="land-title">Discover our newest <b>prime plots.</b></h2>
+          <p class="lead">Get in touch with <strong class="el"><b>ESTATE</b> <i>LUX</i></strong> today and experience true luxury.</p>
+          <p class="muted">Tell us the area, the size and the budget you have in mind. We will send you the plots that fit.</p>
+        </div>
+        <div class="form-card rv">
+          <h3 class="title m">Find me a plot</h3>
+          <div data-land-slot></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="list-band" id="list" aria-labelledby="list-title">
+      <div class="shell band land-grid">
+        <div class="land-copy rv">
+          <p class="eyebrow">Owners</p>
+          <h2 class="title" id="list-title">Have land or a home <b>to sell?</b></h2>
+          <p class="lead">Send us the details in one minute. We will call you to visit, agree on a price and start showing it.</p>
+        </div>
+        <div class="form-card rv">
+          <h3 class="title m">List your property</h3>
+          <div data-list-slot></div>
+        </div>
+      </div>
+    </section>
+  </section>
+
+  <!-- ================= LISTINGS ================= -->
+  <section class="view" id="view-listings" aria-labelledby="listings-title" hidden>
+    <div class="page-head">
+      <canvas class="page-topo" data-topo="64" data-topo-style="soft" aria-hidden="true"></canvas>
+      <div class="shell">
+        <p class="eyebrow">Listings</p>
+        <h1 class="title xl" id="listings-title">Land, villas <b>and apartments</b></h1>
+        <p class="lead">Every listing shows its size and its price. Tap one for the details.</p>
+      </div>
+    </div>
+    <div class="filterbar">
+      <div class="shell filters" data-filters></div>
+    </div>
+    <div class="shell band tight">
+      <p class="count" data-count aria-live="polite"></p>
+      <div class="grid" data-results></div>
+    </div>
+  </section>
+
+  <!-- ================= LISTING ================= -->
+  <section class="view" id="view-listing" hidden>
+    <div class="shell">
+      <a class="back" href="#listings" data-go="listings"><span aria-hidden="true">←</span> All listings</a>
+    </div>
+    <div class="shell" data-stage></div>
+    <div class="shell listing" data-listing></div>
+    <section class="shell band" aria-labelledby="similar-title">
+      <h2 class="title" id="similar-title">You may <b>also like</b></h2>
+      <div class="grid" data-similar></div>
+    </section>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="view" id="view-about" aria-labelledby="about-title" hidden>
+    <div class="page-head">
+      <canvas class="page-topo" data-topo="81" data-topo-style="soft" aria-hidden="true"></canvas>
+      <div class="shell">
+        <p class="eyebrow">About us</p>
+        <h1 class="title xl" id="about-title">Turning properties <b>into possibilities</b></h1>
+        <p class="lead">A real estate office for land, villas and apartments in Lebanon.</p>
+      </div>
+    </div>
+    <div class="shell band about-grid">
+      <div class="about-mark rv"><svg><use href="#mark"/></svg></div>
+      <div class="prose rv">
+        <p>Estate Lux helps people buy and sell land and homes in Lebanon. We look for plots in prime locations, and for villas and apartments that are worth their price.</p>
+        <p>We work the same way on every property: we visit it, we check its papers, and we tell you plainly what it is worth. Then we stay with you until it is signed.</p>
+        <p class="sig"><strong class="el"><b>ESTATE</b> <i>LUX</i></strong><span>Turning properties into possibilities</span></p>
+      </div>
+    </div>
+    <div class="steps-band">
+      <div class="shell band">
+        <div class="sec-head rv"><p class="eyebrow">How it works</p><h2 class="title">From first message <b>to signature</b></h2></div>
+        <ol class="steps">
+          <li><h3>Tell us what you want</h3><p>The area, the size and the budget, on WhatsApp or by phone.</p></li>
+          <li><h3>We shortlist</h3><p>You receive the plots or homes that fit, with their numbers.</p></li>
+          <li><h3>We visit together</h3><p>You see the property on the ground with one of our team.</p></li>
+          <li><h3>We close it</h3><p>We check the papers and stay with you until the signature.</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="view" id="view-contact" aria-labelledby="contact-title" hidden>
+    <div class="page-head">
+      <canvas class="page-topo" data-topo="33" data-topo-style="soft" aria-hidden="true"></canvas>
+      <div class="shell">
+        <p class="eyebrow">Contact us</p>
+        <h1 class="title xl" id="contact-title">Get in touch <b>today</b></h1>
+        <p class="lead">Ask about a listing, book a visit, or tell us what you are looking for.</p>
+      </div>
+    </div>
+    <div class="shell band contact-grid">
+      <div class="contact-info">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <p class="big-num" data-phone></p>
+          <div class="mini" data-phone-actions></div>
+        </div>
+        <div>
+          <p class="eyebrow">Follow us</p>
+          <ul class="socials" data-socials></ul>
+        </div>
+      </div>
+      <div class="form-card">
+        <h2 class="title m">Book a visit or ask a question</h2>
+        <p class="muted">Your request opens in WhatsApp, ready to send.</p>
+        <div data-form-slot="contact"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="shell foot">
+    <div class="foot-brand">
+      <span class="logo"><svg class="logo-mark"><use href="#mark"/></svg><span class="logo-word"><b>ESTATE</b><i>LUX</i></span></span>
+      <p>Turning properties into possibilities.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="#home" data-go="home">Home</a>
+      <a href="#listings" data-go="listings">Listings</a>
+      <a href="#sold" data-go="sold">Sold out</a>
+      <a href="#about" data-go="about">About us</a>
+      <a href="#contact" data-go="contact">Contact us</a>
+    </nav>
+    <div class="foot-contact" data-foot-contact></div>
+  </div>
+  <div class="shell fine">© <span data-year>2026</span> Estate Lux. All rights reserved.</div>
+</footer>
+
+<dialog class="sheet" id="visitSheet" aria-labelledby="sheet-title">
+  <div class="sheet-inner">
+    <div class="sheet-top">
+      <h2 class="title m" id="sheet-title">Get in touch</h2>
+      <button class="icon-btn" type="button" data-close aria-label="Close">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2l12 12M14 2L2 14" stroke="currentColor" stroke-width="1.500" fill="none"/></svg>
+      </button>
+    </div>
+    <div data-form-slot="sheet"></div>
+  </div>
+</dialog>
+
+<div class="lightbox" aria-hidden="true" role="dialog" aria-label="Photo viewer">
+  <button class="icon-btn lb-close" type="button" data-lb-close aria-label="Close photo"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2l12 12M14 2L2 14" stroke="currentColor" stroke-width="1.500" fill="none"/></svg></button>
+  <button class="lb-nav prev" type="button" data-lb-prev aria-label="Previous photo"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 2L4 8l6 6" stroke="currentColor" stroke-width="1.400" fill="none"/></svg></button>
+  <button class="lb-nav next" type="button" data-lb-next aria-label="Next photo"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 2l6 6-6 6" stroke="currentColor" stroke-width="1.400" fill="none"/></svg></button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+</div>
+
+<a class="fab" data-wa-general target="_blank" rel="noopener" aria-label="Chat with Estate Lux on WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5-1.300A10 10 0 1 0 12 2Zm0 18.200a8.200 8.200 0 0 1-4.200-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200Zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.2-.4.7-1.400.1-.2 0-.3 0-.4l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.200 5.200 5.200 0 0 0 1.100 2.800 11.900 11.900 0 0 0 4.600 4c1.700.7 2.300.8 3.200.6a2.700 2.700 0 0 0 1.800-1.200 2.200 2.200 0 0 0 .1-1.300c0-.1-.2-.2-.4-.3Z"/></svg>
+</a>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/topo.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
